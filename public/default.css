@@ -166,6 +166,9 @@ BODY {
 .span-2 {
     grid-column: span 2;
 }
+.span-4 {
+    grid-column: span 4;
+}
 
 .calculator-buttons {
     display: grid;
